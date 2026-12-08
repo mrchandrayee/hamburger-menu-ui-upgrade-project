@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hamburger Menu UI Upgrade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>HAMBURGER MENU UI UPGRADE</h1>
+      <p>HTML | CSS | JS</p>
+    </header>
+
+    <div class="comparison">
+      <section class="demo">
+        <h2>BASIC<br>HAMBURGER MENU</h2>
+        <div class="basic-shell">
+          <header class="basic-header">
+            <button class="basic-toggle" id="basic-toggle" type="button" aria-label="Toggle basic menu" aria-expanded="false">
+              <i class="fa-solid fa-bars"></i>
+            </button>
+            <strong>MyBrand</strong>
+            <button class="basic-close" id="basic-close" type="button" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+          </header>
+          <nav class="basic-menu" id="basic-menu" aria-label="Basic navigation" hidden>
+            <a href="#home"><i class="fa-solid fa-house"></i>Home</a>
+            <a href="#about"><i class="fa-regular fa-user"></i>About</a>
+            <a href="#services"><i class="fa-solid fa-layer-group"></i>Services</a>
+            <a href="#portfolio"><i class="fa-regular fa-folder"></i>Portfolio</a>
+            <a href="#contact"><i class="fa-regular fa-message"></i>Contact</a>
+          </nav>
+        </div>
+      </section>
+
+      <section class="demo">
+        <h2>PREMIUM<br>HAMBURGER MENU</h2>
+        <div class="premium-shell">
+          <nav class="premium-nav" id="premium-nav" aria-label="Premium navigation">
+            <div class="premium-head">
+              <a class="brand" href="#top">MyBrand</a>
+              <button class="premium-toggle" id="premium-toggle" type="button" aria-label="Close premium menu" aria-expanded="true">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+
+            <div class="nav-links">
+              <a class="premium-link" href="#home" data-page="Home">
+                <span class="nav-icon"><i class="fa-solid fa-house"></i></span><span class="link-label">Home</span><i class="fa-solid fa-chevron-right arrow"></i>
+              </a>
+              <a class="premium-link" href="#about" data-page="About">
+                <span class="nav-icon"><i class="fa-regular fa-user"></i></span><span class="link-label">About</span><i class="fa-solid fa-chevron-right arrow"></i>
+              </a>
+              <a class="premium-link" href="#services" data-page="Services">
+                <span class="nav-icon"><i class="fa-solid fa-grip"></i></span><span class="link-label">Services</span><i class="fa-solid fa-chevron-right arrow"></i>
+              </a>
+              <a class="premium-link active" href="#portfolio" data-page="Portfolio">
+                <span class="nav-icon"><i class="fa-regular fa-folder"></i></span><span class="link-label">Portfolio</span><i class="fa-solid fa-chevron-right arrow"></i>
+              </a>
+              <a class="premium-link" href="#contact" data-page="Contact">
+                <span class="nav-icon"><i class="fa-regular fa-message"></i></span><span class="link-label">Contact</span><i class="fa-solid fa-chevron-right arrow"></i>
+              </a>
+            </div>
+
+            <div class="nav-bottom">
+              <a class="premium-link" href="#settings" data-page="Settings">
+                <span class="nav-icon"><i class="fa-solid fa-gear"></i></span><span class="link-label">Settings</span><i class="fa-solid fa-chevron-right arrow"></i>
+              </a>
+              <div class="theme-row">
+                <span class="nav-icon"><i class="fa-regular fa-moon"></i></span>
+                <span class="link-label">Dark Mode</span>
+                <label class="switch" aria-label="Toggle dark mode">
+                  <input type="checkbox" id="dark-toggle">
+                  <span class="slider"></span>
+                </label>
+              </div>
+            </div>
+          </nav>
+          <div class="premium-closed" id="premium-closed" hidden>
+            <button class="open-menu" id="premium-open" type="button" aria-label="Open premium menu">
+              <i class="fa-solid fa-bars"></i>
+            </button>
+            <span>MyBrand</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <p class="selection-status" id="selection-status" aria-live="polite">Select a navigation item to preview its active state.</p>
+    <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
